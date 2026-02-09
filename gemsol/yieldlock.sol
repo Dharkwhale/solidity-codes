@@ -2,6 +2,7 @@
 
 pragma solidity >=0.8.30;
 
+
 /// @title A Simple Savings Bank with Time-Locks
 /// @author Your Name
 /// @notice This contract allows users to save Ether and earn a tiny bonus for patience.
